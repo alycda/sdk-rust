@@ -71,9 +71,11 @@ path = "../macros"
 version = "~1.2.0"
 
 [dev-dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
 futures = "0.3"
 opentelemetry_sdk = { version = "0.32", features = ["testing"] }
 rstest = "0.28"
+sha2 = "0.10"
 
 [features]
 default = ["envconfig", "prometheus"]
@@ -275,3 +277,14 @@ required-features = ["examples", "wasm-examples"]
 
 [lints]
 workspace = true
+
+[[example]]
+name = "mesh-holdout-worker"
+path = "examples/mesh_holdout/worker.rs"
+required-features = ["examples"]
+test = true
+
+[[example]]
+name = "mesh-holdout-starter"
+path = "examples/mesh_holdout/starter.rs"
+required-features = ["examples"]

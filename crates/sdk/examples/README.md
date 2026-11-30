@@ -47,4 +47,5 @@ See each example's README for details and expected output.
 - [Encryption](encryption/) — Custom `PayloadCodec` for payload encryption
 - [Schedules](schedules/) — Creating and managing scheduled workflows
 - [External Storage](../../aws-s3driver/examples/external_storage/) — Offloading large payloads to S3 with a compression codec and a mock S3 server
+- [Mesh Holdout](mesh_holdout/) — A two-device sync check driven by Update barriers, durable timers, and failure-classified retries
 - [WASM Workflows](wasm_workflows/) — Component workflow used by WASM workflow integration tests
